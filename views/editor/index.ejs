@@ -1,0 +1,2101 @@
+<%- contentFor('body') %>
+
+<div class="editor-container">
+    <!-- Left Sidebar -->
+    <div class="sidebar">
+        <div class="sidebar-item active" data-tab="text">
+            <i class="fas fa-font"></i>
+            <span>Text</span>
+        </div>
+        <div class="sidebar-item" data-tab="shapes">
+            <i class="fas fa-shapes"></i>
+            <span>Shapes</span>
+        </div>
+        <div class="sidebar-item" data-tab="photos">
+            <i class="fas fa-images"></i>
+            <span>Photos</span>
+        </div>
+        <div class="sidebar-item" data-tab="videos">
+            <i class="fas fa-video"></i>
+            <span>Videos</span>
+        </div>
+        <div class="sidebar-item" data-tab="icons">
+            <i class="fas fa-icons"></i>
+            <span>Icons</span>
+        </div>
+        <div class="sidebar-item" data-tab="upload">
+            <i class="fas fa-upload"></i>
+            <span>Upload</span>
+        </div>
+        <div class="sidebar-item" data-tab="background">
+            <i class="fas fa-fill-drip"></i>
+            <span>Background</span>
+        </div>
+        <div class="sidebar-item" data-tab="qrcode">
+            <i class="fas fa-qrcode"></i>
+            <span>QR Code</span>
+        </div>
+    </div>
+
+    <!-- Sidebar Content -->
+    <div class="sidebar-content">
+        <!-- Text Panel -->
+        <div class="panel active" id="text-panel">
+            <div class="panel-header">
+                <div class="search-box">
+                    <input type="text" placeholder="Search fonts...">
+                </div>
+            </div>
+            <div class="custom-text-section">
+                <div class="custom-text-input">
+                    <input type="text" id="customTextInput" placeholder="Type your custom text...">
+                    <button id="addCustomText">Add Text</button>
+                </div>
+            </div>
+            <div class="text-templates">
+                <div class="text-template">
+                    <span>Saurabh Singh Rajput </span>
+                </div>
+                <div class="text-template">
+                    <span>Good Morning</span>
+                </div>
+                <div class="text-template">
+                    <span>Have A Nice Day</span>
+                </div>
+                <div class="text-template">
+                    <span>All is Well</span>
+                </div>
+                <div class="text-template">
+                    <span>Congratulations!</span>
+                </div>
+                <div class="text-template">
+                    <span>Thank You</span>
+                </div>
+                <div class="text-template">
+                    <span>Best Regards</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shapes Panel -->
+        <div class="panel" id="shapes-panel">
+            <div class="panel-header">
+                <h3>Basic Shapes</h3>
+            </div>
+            <div class="shapes-grid">
+                <div class="shape-item" data-shape="rectangle">
+                    <div class="shape-preview" style="background: #006400;"></div>
+                    <span>Rectangle</span>
+                </div>
+                <div class="shape-item" data-shape="circle">
+                    <div class="shape-preview" style="background: #006400; border-radius: 50%;"></div>
+                    <span>Circle</span>
+                </div>
+                <div class="shape-item" data-shape="triangle">
+                    <div class="shape-preview" style="width: 0; height: 0; border-left: 25px solid transparent; border-right: 25px solid transparent; border-bottom: 50px solid #006400;"></div>
+                    <span>Triangle</span>
+                </div>
+                <div class="shape-item" data-shape="star">
+                    <div class="shape-preview" style="clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); background: #006400;"></div>
+                    <span>Star</span>
+                </div>
+                <div class="shape-item" data-shape="heart">
+                    <div class="shape-preview" style="clip-path: polygon(50% 15%, 100% 38%, 82% 100%, 50% 80%, 18% 100%, 0% 38%); background: #006400; width: 50px; height: 50px;"></div>
+                    <span>Heart</span>
+                </div>
+                <div class="shape-item" data-shape="hexagon">
+                    <div class="shape-preview" style="clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%); background: #006400;"></div>
+                    <span>Hexagon</span>
+                </div>
+                <div class="shape-item" data-shape="diamond">
+                    <div class="shape-preview" style="clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); background: #006400;"></div>
+                    <span>Diamond</span>
+                </div>
+                <div class="shape-item" data-shape="arrow">
+                    <div class="shape-preview" style="clip-path: polygon(0% 20%, 60% 20%, 60% 0%, 100% 50%, 60% 100%, 60% 80%, 0% 80%); background: #006400;"></div>
+                    <span>Arrow</span>
+                </div>
+                <div class="shape-item" data-shape="parallelogram">
+                    <div class="shape-preview" style="background: #006400; width: 70px; height: 50px; transform: skew(20deg);"></div>
+                    <span>Parallelogram</span>
+                </div>
+                <div class="shape-item" data-shape="trapezoid">
+                    <div class="shape-preview" style="clip-path: polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%); background: #006400; width: 60px; height: 50px;"></div>
+                    <span>Trapezoid</span>
+                </div>
+                <div class="shape-item" data-shape="octagon">
+                    <div class="shape-preview" style="clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%); background: #006400; width: 50px; height: 50px;"></div>
+                    <span>Octagon</span>
+                </div>
+                <div class="shape-item" data-shape="pentagon">
+                    <div class="shape-preview" style="clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%); background: #006400; width: 50px; height: 50px;"></div>
+                    <span>Pentagon</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photos Panel -->
+        <div class="panel" id="photos-panel">
+            <div class="panel-header">
+                <h3>Photos</h3>
+            </div>
+            <div class="photos-grid">
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Nature landscape">
+                    <span>Landscape</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="City view">
+                    <span>City</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Food">
+                    <span>Food</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" alt="Business">
+                    <span>Business</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1434725039720-aaad6dd32dfe" alt="Nature">
+                    <span>Nature</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="Technology">
+                    <span>Technology</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4" alt="Fitness">
+                    <span>Fitness</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97" alt="Coding">
+                    <span>Coding</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Education">
+                    <span>Education</span>
+                </div>
+                <div class="photo-item">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" alt="Shopping">
+                    <span>Shopping</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Videos Panel -->
+        <div class="panel" id="videos-panel">
+            <div class="panel-header">
+                <h3>Videos</h3>
+            </div>
+            <div class="videos-grid">
+                <div class="video-item">
+                    <video src="https://images.unsplash.com/video-1506744038136-46273834b3fb" poster="https://images.unsplash.com/photo-1506744038136-46273834b3fb" loop muted></video>
+                    <span>Nature</span>
+                </div>
+                <div class="video-item">
+                    <video src="https://images.unsplash.com/video-1511919884226-fd3cad34687c" poster="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" loop muted></video>
+                    <span>City</span>
+                </div>
+                <div class="video-item">
+                    <video src="https://images.unsplash.com/video-1504674900247-0877df9cc836" poster="https://images.unsplash.com/photo-1504674900247-0877df9cc836" loop muted></video>
+                    <span>Food</span>
+                </div>
+                <div class="video-item">
+                    <video src="https://images.unsplash.com/video-1486406146926-c627a92ad1ab" poster="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" loop muted></video>
+                    <span>Business</span>
+                </div>
+                <div class="video-item">
+                    <video src="https://images.unsplash.com/video-1434725039720-aaad6dd32dfe" poster="https://images.unsplash.com/photo-1434725039720-aaad6dd32dfe" loop muted></video>
+                    <span>Technology</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Icons Panel -->
+        <div class="panel" id="icons-panel">
+            <div class="panel-header">
+                <h3>Icons</h3>
+            </div>
+            <div class="icons-grid">
+                <div class="icon-item" data-icon="facebook">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </div>
+                <div class="icon-item" data-icon="instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </div>
+                <div class="icon-item" data-icon="twitter">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </div>
+                <div class="icon-item" data-icon="linkedin">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </div>
+                <div class="icon-item" data-icon="youtube">
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                </div>
+                <div class="icon-item" data-icon="linkedin">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </div>
+                <div class="icon-item" data-icon="github">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+                <div class="icon-item" data-icon="whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </div>
+                <div class="icon-item" data-icon="snapchat">
+                    <i class="fab fa-snapchat"></i>
+                    <span>Snapchat</span>
+                </div>
+                <div class="icon-item" data-icon="tiktok">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </div>
+                <div class="icon-item" data-icon="reddit">
+                    <i class="fab fa-reddit"></i>
+                    <span>Reddit</span>
+                </div>
+                <div class="icon-item" data-icon="pinterest">
+                    <i class="fab fa-pinterest"></i>
+                    <span>Pinterest</span>
+                </div>
+                <div class="icon-item" data-icon="telegram">
+                    <i class="fab fa-telegram"></i>
+                    <span>Telegram</span>
+                </div>
+                <div class="icon-item" data-icon="phone">
+                    <i class="fas fa-phone"></i>
+                    <span>Phone</span>
+                </div>
+                <div class="icon-item" data-icon="envelope">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </div>
+                <div class="icon-item" data-icon="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Location</span>
+                </div>
+                <div class="icon-item" data-icon="apple">
+                    <i class="fab fa-apple"></i>
+                    <span>Apple</span>
+                </div>
+                <div class="icon-item" data-icon="android">
+                    <i class="fab fa-android"></i>
+                    <span>Android</span>
+                </div>
+            
+            </div>
+        </div>
+
+        <!-- Upload Panel -->
+        <div class="panel" id="upload-panel">
+            <div class="panel-header">
+                <h3>Upload</h3>
+            </div>
+            <div class="upload-content">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-message">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Drag and drop files here</p>
+                        <p>OR</p>
+                        <label for="fileInput" class="upload-button">Choose Files</label>
+                        <input type="file" id="fileInput" multiple accept="image/*" style="display: none;">
+                    </div>
+                </div>
+                <div class="uploaded-files" id="uploadedFiles">
+                    <!-- Uploaded files will appear here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Panel -->
+        <div class="panel" id="background-panel">
+            <div class="panel-header">
+                <h3>Background</h3>
+            </div>
+            <div class="background-content">
+                <div class="color-section">
+                    <h4>Colors</h4>
+                    <div class="color-grid">
+                        <div class="color-item" style="background: #00ff00;"></div>
+                        <div class="color-item" style="background: #0000ff;"></div>
+                        <div class="color-item" style="background: #ffff00;"></div>
+                        <div class="color-item" style="background: #ff00ff;"></div>
+                        <div class="color-item" style="background: #00ffff;"></div>
+                        <div class="color-item" style="background: #ffffff;"></div>
+                        <div class="color-item" style="background: #000000;"></div>
+                        <div class="color-item" style="background: #FFA500;"></div>
+                        <div class="color-item" style="background: #800080;"></div>
+                        <div class="color-item" style="background: #008000;"></div>
+                        <div class="color-item" style="background: #FFC0CB;"></div>
+                        <div class="color-item" style="background: #808080;"></div>
+                        <div class="color-item" style="background: #800000;"></div>
+                        <div class="color-item" style="background: #FFD700;"></div>
+                        <div class="color-item" style="background: #4B0082;"></div>
+                        <div class="color-item" style="background: #F0F8FF;"></div>
+                        <div class="color-item" style="background: #8B4513;"></div>
+                        <div class="color-item" style="background: #7FFFD4;"></div>
+                        <div class="color-item" style="background: #DEB887;"></div>
+                    </div>
+                </div>
+                <div class="gradient-section">
+                    <h4>Gradients</h4>
+                    <div class="gradient-grid">
+                        <div class="gradient-item" style="background: linear-gradient(45deg, #ff0000, #00ff00);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(45deg, #0000ff, #ffff00);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(45deg, #ff00ff, #00ffff);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(45deg, #000000, #ffffff);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(to right, #FFA500, #FF6347);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(to right, #4B0082, #800080);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(to right, #00CED1, #40E0D0);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(to right, #FFD700, #FFA500);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(135deg, #FF69B4, #DDA0DD);"></div>
+                        <div class="gradient-item" style="background: linear-gradient(135deg, #98FB98, #3CB371);"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- QR Code Panel -->
+        <div class="panel" id="qrcode-panel">
+            <div class="panel-header">
+                <h3>QR Code</h3>
+            </div>
+            <div class="qrcode-content">
+                <div class="qrcode-input">
+                    <input type="text" id="qrcodeInput" placeholder="Enter URL or text...">
+                    <button id="generateQR">Generate QR</button>
+                </div>
+                <div class="qrcode-preview" id="qrcodePreview"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Editor Area -->
+    <div class="editor-main">
+        <!-- Top Toolbar -->
+        <div class="editor-toolbar">
+            <div class="toolbar-center">
+                <span>100</span>
+                <span>%</span>
+                <span class="design-name">Untitled Design</span>
+                <button class="share-btn">Share</button>
+                <button class="download-btn">Download</button>
+            </div>
+        </div>
+
+        <!-- Canvas Area -->
+        <div class="canvas-container">
+            <div id="designCanvas"></div>
+        </div>
+    </div>
+
+    <!-- Properties Panel -->
+    <div class="properties-panel">
+        <div class="panel-header">
+            <h3>Properties</h3>
+        </div>
+        <div class="layering-controls">
+            <button class="layer-btn bring-forward">
+                <i class="fas fa-level-up-alt"></i>
+                Bring Forward
+            </button>
+            <button class="layer-btn send-backward">
+                <i class="fas fa-level-down-alt"></i>
+                Send Backward
+            </button>
+            <button class="layer-btn bring-to-front">
+                <i class="fas fa-arrow-up"></i>
+                Bring to Front
+            </button>
+            <button class="layer-btn send-to-back">
+                <i class="fas fa-arrow-down"></i>
+                Send to Back
+            </button>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Base Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.editor-container {
+    display: flex;
+    height: 100vh;
+    background: #f5f5f5;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 80px;
+    background: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+.sidebar-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.sidebar-item i {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.sidebar-item span {
+    font-size: 12px;
+    color: #fff;
+    text-align: center;
+}
+
+.sidebar-item:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.sidebar-item.active {
+    background: rgba(255,255,255,0.2);
+}
+
+.sidebar-item.active i,
+.sidebar-item.active span {
+    color: #00ff40;
+}
+
+/* Sidebar Content */
+.sidebar-content {
+    width: 300px;
+    background: white;
+    border-right: 1px solid #ddd;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+.custom-text-section {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.custom-text-input {
+    display: flex;
+    gap: 10px;
+}
+
+.custom-text-input input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.custom-text-input button {
+    padding: 8px 16px;
+    background: #006400;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.text-templates {
+    padding: 15px;
+}
+
+.text-template {
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.text-template:hover {
+    background: #f0f0f0;
+}
+
+/* Main Editor Area */
+.editor-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.editor-toolbar {
+    height: 60px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.toolbar-center {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.share-btn, .download-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.download-btn {
+    background: #006400;
+    color: white;
+}
+
+.canvas-container {
+    flex: 1;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#designCanvas {
+    width: 800px;
+    height: 600px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Properties Panel */
+.properties-panel {
+    width: 300px;
+    background: white;
+    border-left: 1px solid #ddd;
+}
+
+.panel-header {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Add these new styles */
+.panel {
+    display: none;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.panel.active {
+    display: block;
+}
+
+.panel-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.shapes-content,
+.photos-content,
+.icons-content,
+.upload-content {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+}
+
+/* Add these styles */
+.shapes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.shape-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.shape-item:hover {
+    background: #f0f0f0;
+}
+
+.shape-preview {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.shape-item span {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Add these styles */
+.photos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+.photo-item {
+    position: relative;
+    aspect-ratio: 4/3;
+    cursor: pointer;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.photo-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.photo-item:hover img {
+    transform: scale(1.1);
+}
+
+.photo-item span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+}
+
+.photo-item:hover span {
+    transform: translateY(0);
+}
+
+/* Add these icon styles */
+.icons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.icon-item:hover {
+    background: #f0f0f0;
+    transform: scale(1.05);
+}
+
+.icon-item i {
+    font-size: 24px;
+    color: #006400;
+}
+
+.icon-item span {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Add these upload panel styles */
+.upload-content {
+    padding: 20px;
+}
+
+.upload-area {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+    background: #f9f9f9;
+    transition: all 0.3s;
+    margin-bottom: 20px;
+}
+
+.upload-area.drag-over {
+    background: #e3f2fd;
+    border-color: #006400;
+}
+
+.upload-message {
+    color: #666;
+}
+
+.upload-message i {
+    font-size: 48px;
+    color: #006400;
+    margin-bottom: 15px;
+}
+
+.upload-message p {
+    margin: 10px 0;
+}
+
+.upload-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #006400;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.upload-button:hover {
+    background: #006400;
+}
+
+.uploaded-files {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.uploaded-file {
+    position: relative;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.uploaded-file img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.uploaded-file .remove-file {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff4444;
+}
+
+.uploaded-file .remove-file:hover {
+    background: white;
+}
+
+/* Add these resize handle styles */
+.resize-handle {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #006400;
+    border-radius: 50%;
+    border: 2px solid white;
+    z-index: 100;
+}
+
+.resize-handle.nw { top: -5px; left: -5px; cursor: nw-resize; }
+.resize-handle.ne { top: -5px; right: -5px; cursor: ne-resize; }
+.resize-handle.sw { bottom: -5px; left: -5px; cursor: sw-resize; }
+.resize-handle.se { bottom: -5px; right: -5px; cursor: se-resize; }
+
+.canvas-element {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    cursor: move;
+}
+
+.canvas-element.selected {
+    outline: 2px solid #006400;
+}
+
+/* Add styles for delete button on elements */
+.delete-btn {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    height: 24px;
+    padding: 0 10px;
+    background: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 12px;
+    z-index: 101;
+}
+
+.canvas-element.selected .delete-btn {
+    display: flex;
+}
+
+/* Add these opacity control styles */
+.opacity-control {
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: none;
+    align-items: center;
+    gap: 10px;
+    z-index: 102;
+}
+
+.opacity-control label {
+    font-size: 12px;
+    color: #666;
+}
+
+.opacity-control .opacity-slider {
+    width: 100px;
+    height: 4px;
+    -webkit-appearance: none;
+    background: #ddd;
+    border-radius: 2px;
+    outline: none;
+}
+
+.opacity-control .opacity-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    background: #006400;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.opacity-control .opacity-value {
+    font-size: 12px;
+    color: #666;
+    min-width: 40px;
+}
+
+/* Add these new styles for selection and grouping */
+.canvas-element.selected {
+    outline: 2px solid #006400;
+}
+
+.canvas-element.multi-selected {
+    outline: 2px dashed #006400;
+}
+
+.group-controls {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: none;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.group-controls.active {
+    display: flex;
+}
+
+.group-btn, .ungroup-btn {
+    padding: 8px 16px;
+    background: #006400;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.group-btn:hover, .ungroup-btn:hover {
+    background: #006400;
+}
+
+.grouped-element {
+    position: relative;
+    cursor: move;
+}
+
+.grouped-element .group-indicator {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #006400;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* Add these styles for color and gradient items */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 15px;
+}
+
+.color-item {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    transition: transform 0.2s;
+}
+
+.color-item:hover {
+    transform: scale(1.1);
+}
+
+.gradient-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 15px;
+}
+
+.gradient-item {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    transition: transform 0.2s;
+}
+
+.gradient-item:hover {
+    transform: scale(1.1);
+}
+
+.color-section, .gradient-section {
+    padding: 10px 0;
+}
+
+.color-section h4, .gradient-section h4 {
+    margin: 0 0 10px 15px;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Add these styles for video panel */
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+.video-item {
+    position: relative;
+    aspect-ratio: 16/9;
+    cursor: pointer;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.video-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.video-item video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.video-item:hover video {
+    transform: scale(1.1);
+}
+
+.video-item span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+}
+
+.video-item:hover span {
+    transform: translateY(0);
+}
+
+/* Add styles for video element in canvas */
+.canvas-element.video-element {
+    width: 300px;
+    height: 200px;
+}
+
+.canvas-element.video-element video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Add these styles for layering controls */
+.layering-controls {
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.layer-btn {
+    padding: 8px;
+    background: #006400;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.layer-btn:hover {
+    background: #004d00;
+}
+
+.layer-btn i {
+    font-size: 14px;
+}
+</style>
+
+<!-- Add Font Awesome CDN in the head section -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<!-- Add html2canvas library in head section -->
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+<!-- Add QR Code library -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.4.4/build/qrcode.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Get all sidebar items and panels
+    const sidebarItems = document.querySelectorAll('.sidebar-item');
+    const panels = document.querySelectorAll('.panel');
+    
+    // Add click event to sidebar items
+    sidebarItems.forEach(item => {
+        item.addEventListener('click', function() {
+            // Remove active class from all items and panels
+            sidebarItems.forEach(i => i.classList.remove('active'));
+            panels.forEach(p => p.classList.remove('active'));
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Show corresponding panel
+            const tabName = this.getAttribute('data-tab');
+            const panelId = tabName + '-panel';
+            const targetPanel = document.getElementById(panelId);
+            
+            if (targetPanel) {
+                targetPanel.classList.add('active');
+                console.log('Activating panel:', panelId); // Debug log
+            } else {
+                console.error('Panel not found:', panelId); // Debug log
+            }
+        });
+    });
+
+    // Set initial active panel
+    const initialPanel = document.querySelector('.sidebar-item.active');
+    if (initialPanel) {
+        const tabName = initialPanel.getAttribute('data-tab');
+        const panelId = tabName + '-panel';
+        const targetPanel = document.getElementById(panelId);
+        if (targetPanel) {
+            targetPanel.classList.add('active');
+        }
+    }
+
+    // Existing text functionality...
+    const customTextInput = document.getElementById('customTextInput');
+    const addCustomText = document.getElementById('addCustomText');
+    const designCanvas = document.getElementById('designCanvas');
+    
+    // Add custom text
+    addCustomText.addEventListener('click', function() {
+        const text = customTextInput.value.trim();
+        if (!text) return;
+        
+        const textElement = createTextElement(text);
+        designCanvas.appendChild(textElement);
+        customTextInput.value = '';
+    });
+    
+    // Handle text template clicks
+    document.querySelectorAll('.text-template').forEach(template => {
+        template.addEventListener('click', function() {
+            const text = template.querySelector('span').textContent;
+            
+            const textElement = createTextElement(text);
+            designCanvas.appendChild(textElement);
+        });
+    });
+
+    // Add this to your existing script
+    document.querySelectorAll('.shape-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const shapeType = this.getAttribute('data-shape');
+            console.log('Creating shape:', shapeType); // Debug log
+            const shapeElement = document.createElement('div');
+            shapeElement.className = 'canvas-element shape-element';
+            shapeElement.style.position = 'absolute';
+            shapeElement.style.left = '50%';
+            shapeElement.style.top = '50%';
+            shapeElement.style.transform = 'translate(-50%, -50%)';
+            shapeElement.style.width = '100px';
+            shapeElement.style.height = '100px';
+            shapeElement.style.background = '#0095ff';
+            shapeElement.style.cursor = 'move';
+            shapeElement.style.zIndex = '1';
+            
+            // Apply shape-specific styles
+            switch(shapeType) {
+                case 'rectangle':
+                    // Rectangle is default
+                    break;
+                case 'circle':
+                    shapeElement.style.borderRadius = '50%';
+                    break;
+                case 'triangle':
+                    shapeElement.style.clipPath = 'polygon(50% 0%, 0% 100%, 100% 100%)';
+                    break;
+                case 'star':
+                    shapeElement.style.clipPath = 'polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)';
+                    break;
+                case 'heart':
+                    shapeElement.style.clipPath = "path('M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402M17.726 1.01c-2.203 0-4.446 1.042-5.726 3.238-1.285-2.206-3.522-3.248-5.719-3.248C3.066.99 0 2.945 0 7.191c0 4.661 5.571 9.429 12 15.402 6.43-5.973 12-10.742 12-15.402 0-4.246-3.066-6.181-6.274-6.181')";
+                    break;
+                case 'hexagon':
+                    shapeElement.style.clipPath = 'polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)';
+                    break;
+                case 'diamond':
+                    shapeElement.style.clipPath = 'polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)';
+                    break;
+                case 'arrow':
+                    shapeElement.style.clipPath = 'polygon(0% 20%, 60% 20%, 60% 0%, 100% 50%, 60% 100%, 60% 80%, 0% 80%)';
+                    break;
+            }
+            
+            // Add all necessary controls
+            addResizeHandles(shapeElement);
+            makeElementDraggable(shapeElement);
+            addDoubleClickListener(shapeElement);
+            addDeleteButton(shapeElement);
+            
+            designCanvas.appendChild(shapeElement);
+        });
+    });
+
+    // Add this to your existing script
+    document.querySelectorAll('.photo-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const img = this.querySelector('img');
+            const photoElement = createImageElement(img.src);
+            designCanvas.appendChild(photoElement);
+        });
+    });
+
+    // Add this to your existing script
+    document.querySelectorAll('.icon-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const originalIcon = this.querySelector('i');
+            const iconElement = createImageElement(originalIcon.className, true);
+            designCanvas.appendChild(iconElement);
+        });
+    });
+
+    const uploadArea = document.getElementById('uploadArea');
+    const fileInput = document.getElementById('fileInput');
+    const uploadedFiles = document.getElementById('uploadedFiles');
+
+    // Prevent default drag behaviors
+    ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+        uploadArea.addEventListener(eventName, preventDefaults, false);
+        document.body.addEventListener(eventName, preventDefaults, false);
+    });
+
+    // Highlight drop zone when item is dragged over it
+    ['dragenter', 'dragover'].forEach(eventName => {
+        uploadArea.addEventListener(eventName, highlight, false);
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+        uploadArea.addEventListener(eventName, unhighlight, false);
+    });
+
+    // Handle dropped files
+    uploadArea.addEventListener('drop', handleDrop, false);
+    
+    // Handle file input change
+    fileInput.addEventListener('change', handleFiles, false);
+
+    function preventDefaults (e) {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+
+    function highlight(e) {
+        uploadArea.classList.add('drag-over');
+    }
+
+    function unhighlight(e) {
+        uploadArea.classList.remove('drag-over');
+    }
+
+    function handleDrop(e) {
+        const dt = e.dataTransfer;
+        const files = dt.files;
+        handleFiles({ target: { files: files } });
+    }
+
+    function handleFiles(e) {
+        const files = [...e.target.files];
+        files.forEach(uploadFile);
+    }
+
+    function uploadFile(file) {
+        if (!file.type.startsWith('image/')) {
+            alert('Please upload only image files.');
+            return;
+        }
+
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        
+        reader.onloadend = function() {
+            // Create thumbnail in uploaded files section
+            const thumbnail = createThumbnail(reader.result, file.name);
+            uploadedFiles.appendChild(thumbnail);
+        }
+    }
+
+    function createThumbnail(src, fileName) {
+        const div = document.createElement('div');
+        div.className = 'uploaded-file';
+        
+        const img = document.createElement('img');
+        img.src = src;
+        
+        const removeBtn = document.createElement('button');
+        removeBtn.className = 'remove-file';
+        removeBtn.innerHTML = '<i class="fas fa-times"></i>';
+        
+        div.appendChild(img);
+        div.appendChild(removeBtn);
+        
+        // Add click event to add to canvas
+        div.addEventListener('click', function(e) {
+            if (e.target !== removeBtn && !removeBtn.contains(e.target)) {
+                addToCanvas(src);
+            }
+        });
+        
+        // Add click event to remove button
+        removeBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            div.remove();
+        });
+        
+        return div;
+    }
+
+    function addToCanvas(src) {
+        const photoElement = createImageElement(src);
+        designCanvas.appendChild(photoElement);
+    }
+
+    // Update the element creation functions
+    function addDeleteButton(element) {
+        const deleteBtn = document.createElement('button');
+        deleteBtn.className = 'delete-btn';
+        deleteBtn.innerHTML = '<i class="fas fa-trash"></i> Delete';
+        deleteBtn.style.display = 'none';
+        
+        deleteBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            element.remove();
+        });
+        
+        element.appendChild(deleteBtn);
+    }
+
+    function createTextElement(text) {
+        const textElement = document.createElement('div');
+        textElement.className = 'canvas-element text-element';
+        textElement.textContent = text;
+        textElement.style.position = 'absolute';
+        textElement.style.left = '50%';
+        textElement.style.top = '50%';
+        textElement.style.transform = 'translate(-50%, -50%)';
+        textElement.style.fontSize = '24px';
+        textElement.style.minWidth = '50px';
+        textElement.style.minHeight = '30px';
+        textElement.style.padding = '10px';
+        textElement.style.cursor = 'move';
+        textElement.style.color = '#000000';
+        textElement.style.zIndex = '1';
+        
+        addResizeHandles(textElement);
+        makeElementDraggable(textElement);
+        addDoubleClickListener(textElement);
+        addDeleteButton(textElement);
+        
+        // Add to canvas with proper layering
+        const canvas = document.getElementById('designCanvas');
+        canvas.appendChild(textElement);
+        
+        return textElement;
+    }
+
+    function createShapeElement(shapeType) {
+        const shapeElement = document.createElement('div');
+        shapeElement.className = 'canvas-element shape-element';
+        shapeElement.style.position = 'absolute';
+        shapeElement.style.left = '50%';
+        shapeElement.style.top = '50%';
+        shapeElement.style.transform = 'translate(-50%, -50%)';
+        shapeElement.style.width = '100px';
+        shapeElement.style.height = '100px';
+        shapeElement.style.background = '#006400';
+        shapeElement.style.cursor = 'move';
+        shapeElement.style.zIndex = '1';
+        
+        // Create a container for the shape
+        const shapeContainer = document.createElement('div');
+        shapeContainer.style.width = '100%';
+        shapeContainer.style.height = '100%';
+        shapeContainer.style.position = 'relative';
+        
+        // Create the actual shape
+        const shape = document.createElement('div');
+        shape.style.width = '100%';
+        shape.style.height = '100%';
+        shape.style.background = '#006400';
+        
+        // Apply shape-specific styles
+        switch(shapeType) {
+            case 'rectangle':
+                // Rectangle is default
+                break;
+            case 'circle':
+                shape.style.borderRadius = '50%';
+                break;
+            case 'triangle':
+                shape.style.clipPath = 'polygon(50% 0%, 0% 100%, 100% 100%)';
+                break;
+            case 'star':
+                shape.style.clipPath = 'polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)';
+                break;
+            case 'heart':
+                shape.style.clipPath = "path('M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402M17.726 1.01c-2.203 0-4.446 1.042-5.726 3.238-1.285-2.206-3.522-3.248-5.719-3.248C3.066.99 0 2.945 0 7.191c0 4.661 5.571 9.429 12 15.402 6.43-5.973 12-10.742 12-15.402 0-4.246-3.066-6.181-6.274-6.181')";
+                break;
+            case 'hexagon':
+                shape.style.clipPath = 'polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)';
+                break;
+            case 'diamond':
+                shape.style.clipPath = 'polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)';
+                break;
+            case 'arrow':
+                shape.style.clipPath = 'polygon(0% 20%, 60% 20%, 60% 0%, 100% 50%, 60% 100%, 60% 80%, 0% 80%)';
+                break;
+        }
+        
+        // Add the shape to the container
+        shapeContainer.appendChild(shape);
+        shapeElement.appendChild(shapeContainer);
+        
+        // Add all necessary controls
+        addResizeHandles(shapeElement);
+        makeElementDraggable(shapeElement);
+        addDoubleClickListener(shapeElement);
+        addDeleteButton(shapeElement);
+        
+        // Add to canvas with proper layering
+        const canvas = document.getElementById('designCanvas');
+        canvas.appendChild(shapeElement);
+        
+        return shapeElement;
+    }
+
+    function createImageElement(src, isIcon = false) {
+        const element = document.createElement('div');
+        element.className = 'canvas-element ' + (isIcon ? 'icon-element' : 'photo-element');
+        element.style.position = 'absolute';
+        element.style.left = '50%';
+        element.style.top = '50%';
+        element.style.transform = 'translate(-50%, -50%)';
+        element.style.cursor = 'move';
+        element.style.zIndex = '1';
+        
+        if (isIcon) {
+            const icon = document.createElement('i');
+            icon.className = src;
+            icon.style.fontSize = '40px';
+            icon.style.color = '#0095ff';
+            element.appendChild(icon);
+            element.style.width = '60px';
+            element.style.height = '60px';
+            element.style.display = 'flex';
+            element.style.alignItems = 'center';
+            element.style.justifyContent = 'center';
+        } else {
+            const img = document.createElement('img');
+            img.src = src;
+            img.style.width = '100%';
+            img.style.height = '100%';
+            img.style.objectFit = 'cover';
+            element.appendChild(img);
+            element.style.width = '200px';
+            element.style.height = '150px';
+        }
+        
+        addResizeHandles(element);
+        makeElementDraggable(element);
+        addDoubleClickListener(element);
+        addDeleteButton(element);
+        
+        // Add to canvas with proper layering
+        const canvas = document.getElementById('designCanvas');
+        canvas.appendChild(element);
+        
+        return element;
+    }
+
+    // Add these new helper functions
+    function addResizeHandles(element) {
+        const handles = ['nw', 'ne', 'sw', 'se'];
+        handles.forEach(pos => {
+            const handle = document.createElement('div');
+            handle.className = `resize-handle ${pos}`;
+            handle.style.position = 'absolute';
+            handle.style.width = '10px';
+            handle.style.height = '10px';
+            handle.style.background = '#0095ff';
+            handle.style.border = '2px solid white';
+            handle.style.borderRadius = '50%';
+            handle.style.zIndex = '100';
+            // Initially hide the resize handles
+            handle.style.display = 'none';
+            
+            switch(pos) {
+                case 'nw':
+                    handle.style.top = '-5px';
+                    handle.style.left = '-5px';
+                    handle.style.cursor = 'nw-resize';
+                    break;
+                case 'ne':
+                    handle.style.top = '-5px';
+                    handle.style.right = '-5px';
+                    handle.style.cursor = 'ne-resize';
+                    break;
+                case 'sw':
+                    handle.style.bottom = '-5px';
+                    handle.style.left = '-5px';
+                    handle.style.cursor = 'sw-resize';
+                    break;
+                case 'se':
+                    handle.style.bottom = '-5px';
+                    handle.style.right = '-5px';
+                    handle.style.cursor = 'se-resize';
+                    break;
+            }
+            
+            handle.addEventListener('mousedown', (e) => startResize(e, element, pos));
+            element.appendChild(handle);
+        });
+    }
+
+    function startResize(e, element, direction) {
+        e.stopPropagation();
+        
+        const startX = e.clientX;
+        const startY = e.clientY;
+        const startWidth = element.offsetWidth;
+        const startHeight = element.offsetHeight;
+        const startLeft = element.offsetLeft;
+        const startTop = element.offsetTop;
+        
+        function handleResize(e) {
+            let newWidth = startWidth;
+            let newHeight = startHeight;
+            let newLeft = startLeft;
+            let newTop = startTop;
+            
+            if (direction.includes('e')) {
+                newWidth = startWidth + (e.clientX - startX);
+            } else if (direction.includes('w')) {
+                newWidth = startWidth - (e.clientX - startX);
+                newLeft = startLeft + (e.clientX - startX);
+            }
+            
+            if (direction.includes('s')) {
+                newHeight = startHeight + (e.clientY - startY);
+            } else if (direction.includes('n')) {
+                newHeight = startHeight - (e.clientY - startY);
+                newTop = startTop + (e.clientY - startY);
+            }
+            
+            // Maintain minimum size
+            if (newWidth >= 20 && newHeight >= 20) {
+                element.style.width = `${newWidth}px`;
+                element.style.height = `${newHeight}px`;
+                element.style.left = `${newLeft}px`;
+                element.style.top = `${newTop}px`;
+                
+                // Adjust font size for text elements
+                if (element.classList.contains('text-element')) {
+                    const scale = Math.min(newWidth / startWidth, newHeight / startHeight);
+                    const fontSize = parseFloat(window.getComputedStyle(element).fontSize);
+                    element.style.fontSize = `${fontSize * scale}px`;
+                }
+                
+                // Adjust icon size
+                if (element.classList.contains('icon-element')) {
+                    const icon = element.querySelector('i');
+                    const scale = Math.min(newWidth / startWidth, newHeight / startHeight);
+                    const fontSize = parseFloat(window.getComputedStyle(icon).fontSize);
+                    icon.style.fontSize = `${fontSize * scale}px`;
+                }
+            }
+        }
+        
+        function stopResize() {
+            document.removeEventListener('mousemove', handleResize);
+            document.removeEventListener('mouseup', stopResize);
+        }
+        
+        document.addEventListener('mousemove', handleResize);
+        document.addEventListener('mouseup', stopResize);
+    }
+
+    // Add double click listener to toggle resize handles
+    function addDoubleClickListener(element) {
+        const opacityControl = addOpacityControl(element);
+        
+        element.addEventListener('dblclick', function(e) {
+            e.stopPropagation();
+            
+            // Remove selection from other elements
+            document.querySelectorAll('.canvas-element').forEach(el => {
+                if (el !== element) {
+                    el.classList.remove('selected');
+                    el.querySelectorAll('.resize-handle').forEach(handle => {
+                        handle.style.display = 'none';
+                    });
+                    if (el.querySelector('.delete-btn')) {
+                        el.querySelector('.delete-btn').style.display = 'none';
+                    }
+                    if (el.querySelector('.opacity-control')) {
+                        el.querySelector('.opacity-control').style.display = 'none';
+                    }
+                }
+            });
+            
+            // Toggle selection and handles for this element
+            element.classList.toggle('selected');
+            const isSelected = element.classList.contains('selected');
+            
+            element.querySelectorAll('.resize-handle').forEach(handle => {
+                handle.style.display = isSelected ? 'block' : 'none';
+            });
+            
+            if (element.querySelector('.delete-btn')) {
+                element.querySelector('.delete-btn').style.display = isSelected ? 'flex' : 'none';
+            }
+            if (element.querySelector('.opacity-control')) {
+                element.querySelector('.opacity-control').style.display = isSelected ? 'flex' : 'none';
+            }
+        });
+    }
+
+    // Add click listener to canvas to deselect all elements
+    document.getElementById('designCanvas').addEventListener('click', function(e) {
+        if (e.target === this) {
+            document.querySelectorAll('.canvas-element').forEach(element => {
+                element.classList.remove('selected', 'multi-selected');
+                element.querySelectorAll('.resize-handle').forEach(handle => {
+                    handle.style.display = 'none';
+                });
+                element.querySelector('.delete-btn').style.display = 'none';
+                element.querySelector('.opacity-control').style.display = 'none';
+            });
+            selectedElements.clear();
+            groupControls.classList.remove('active');
+        }
+    });
+
+    // Add download functionality
+    document.querySelector('.download-btn').addEventListener('click', function() {
+        // Hide resize handles before capturing
+        document.querySelectorAll('.resize-handle').forEach(handle => {
+            handle.style.display = 'none';
+        });
+        
+        // Remove selection outline
+        document.querySelectorAll('.canvas-element').forEach(element => {
+            element.classList.remove('selected');
+        });
+        
+        const canvas = document.getElementById('designCanvas');
+        
+        html2canvas(canvas, {
+            backgroundColor: 'white',
+            scale: 2, // For better quality
+            useCORS: true // To handle cross-origin images
+        }).then(function(canvas) {
+            // Create download link
+            const link = document.createElement('a');
+            link.download = 'my-design.png';
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        });
+    });
+
+    // Add background functionality
+    document.querySelectorAll('.color-item, .gradient-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const background = window.getComputedStyle(this).background;
+            document.getElementById('designCanvas').style.background = background;
+        });
+    });
+
+    // Add QR code functionality
+    document.getElementById('generateQR').addEventListener('click', function() {
+        const text = document.getElementById('qrcodeInput').value.trim();
+        if (!text) return;
+        
+        const preview = document.getElementById('qrcodePreview');
+        preview.innerHTML = '';
+        
+        QRCode.toCanvas(preview, text, { width: 200 }, function(error) {
+            if (error) console.error(error);
+            
+            // Add click to add to canvas
+            preview.style.cursor = 'pointer';
+            preview.addEventListener('click', function() {
+                const qrElement = document.createElement('div');
+                qrElement.className = 'canvas-element qr-element';
+                qrElement.style.position = 'absolute';
+                qrElement.style.left = '50%';
+                qrElement.style.top = '50%';
+                qrElement.style.transform = 'translate(-50%, -50%)';
+                qrElement.style.width = '200px';
+                qrElement.style.height = '200px';
+                
+                const qrImage = preview.cloneNode(true);
+                qrImage.style.width = '100%';
+                qrImage.style.height = '100%';
+                
+                qrElement.appendChild(qrImage);
+                document.getElementById('designCanvas').appendChild(qrElement);
+                
+                addResizeHandles(qrElement);
+                makeElementDraggable(qrElement);
+                addDoubleClickListener(qrElement);
+            });
+        });
+    });
+
+    function addOpacityControl(element) {
+        // Create opacity control container
+        const opacityControl = document.createElement('div');
+        opacityControl.className = 'opacity-control';
+        opacityControl.innerHTML = `
+            <label>Opacity:</label>
+            <input type="range" min="0" max="100" value="100" class="opacity-slider">
+            <span class="opacity-value">100%</span>
+        `;
+        
+        element.appendChild(opacityControl);
+        
+        // Add event listener for opacity slider
+        const slider = opacityControl.querySelector('.opacity-slider');
+        const valueDisplay = opacityControl.querySelector('.opacity-value');
+        
+        slider.addEventListener('input', function() {
+            const opacity = this.value / 100;
+            element.style.opacity = opacity;
+            valueDisplay.textContent = this.value + '%';
+        });
+        
+        return opacityControl;
+    }
+
+    // Add these new variables at the top of your script
+    let selectedElements = new Set();
+    let isMultiSelectMode = false;
+
+    // Add this after your existing event listeners
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Shift') {
+            isMultiSelectMode = true;
+        }
+    });
+
+    document.addEventListener('keyup', function(e) {
+        if (e.key === 'Shift') {
+            isMultiSelectMode = false;
+        }
+    });
+
+    // Create group controls
+    const groupControls = document.createElement('div');
+    groupControls.className = 'group-controls';
+    groupControls.innerHTML = `
+        <button class="group-btn">Group Elements</button>
+        <button class="ungroup-btn">Ungroup Elements</button>
+    `;
+    document.body.appendChild(groupControls);
+
+    // Modify the makeElementDraggable function
+    function makeElementDraggable(element) {
+        element.addEventListener('mousedown', function(e) {
+            if (e.target.classList.contains('resize-handle') || e.target.classList.contains('delete-btn')) return;
+            
+            // Handle selection
+            if (!isMultiSelectMode) {
+                selectedElements.clear();
+                document.querySelectorAll('.canvas-element').forEach(el => {
+                    el.classList.remove('multi-selected');
+                });
+            }
+            
+            if (!element.classList.contains('grouped-element')) {
+                element.classList.add('multi-selected');
+                selectedElements.add(element);
+            }
+            
+            // Show group controls if multiple elements are selected
+            if (selectedElements.size > 1) {
+                groupControls.classList.add('active');
+            }
+            
+            const startX = e.clientX - element.offsetLeft;
+            const startY = e.clientY - element.offsetTop;
+            
+            // Get all elements that are stacked on top of this element
+            const stackedElements = getStackedElements(element);
+            
+            function moveElement(e) {
+                if (element.classList.contains('grouped-element')) {
+                    // Move all elements in the group
+                    const group = element.querySelectorAll('.canvas-element:not(.group-indicator)');
+                    group.forEach(el => {
+                        const currentLeft = parseInt(el.style.left);
+                        const currentTop = parseInt(el.style.top);
+                        el.style.left = `${currentLeft + (e.clientX - startX)}px`;
+                        el.style.top = `${currentTop + (e.clientY - startY)}px`;
+                    });
+                } else {
+                    // Calculate the movement
+                    const deltaX = e.clientX - startX - element.offsetLeft;
+                    const deltaY = e.clientY - startY - element.offsetTop;
+                    
+                    // Move the main element
+                    element.style.left = `${element.offsetLeft + deltaX}px`;
+                    element.style.top = `${element.offsetTop + deltaY}px`;
+                    
+                    // Move all stacked elements
+                    stackedElements.forEach(el => {
+                        el.style.left = `${el.offsetLeft + deltaX}px`;
+                        el.style.top = `${el.offsetTop + deltaY}px`;
+                    });
+                }
+            }
+            
+            function stopMoving() {
+                document.removeEventListener('mousemove', moveElement);
+                document.removeEventListener('mouseup', stopMoving);
+            }
+            
+            document.addEventListener('mousemove', moveElement);
+            document.addEventListener('mouseup', stopMoving);
+        });
+    }
+
+    // Add this new function to get stacked elements
+    function getStackedElements(element) {
+        const rect = element.getBoundingClientRect();
+        const stackedElements = [];
+        
+        document.querySelectorAll('.canvas-element').forEach(el => {
+            if (el !== element && !el.classList.contains('grouped-element')) {
+                const elRect = el.getBoundingClientRect();
+                
+                // Check if element is stacked on top with some tolerance
+                const tolerance = 10; // 10px tolerance for overlap detection
+                
+                if (elRect.left >= (rect.left - tolerance) && 
+                    elRect.right <= (rect.right + tolerance) && 
+                    elRect.top >= (rect.top - tolerance) && 
+                    elRect.bottom <= (rect.bottom + tolerance)) {
+                    stackedElements.push(el);
+                }
+            }
+        });
+        
+        return stackedElements;
+    }
+
+    // Add group functionality
+    document.querySelector('.group-btn').addEventListener('click', function() {
+        if (selectedElements.size < 2) return;
+        
+        // Create group container
+        const groupContainer = document.createElement('div');
+        groupContainer.className = 'canvas-element grouped-element';
+        groupContainer.style.position = 'absolute';
+        
+        // Calculate group bounds
+        let minLeft = Infinity, minTop = Infinity;
+        let maxRight = -Infinity, maxBottom = -Infinity;
+        
+        selectedElements.forEach(element => {
+            const rect = element.getBoundingClientRect();
+            minLeft = Math.min(minLeft, rect.left);
+            minTop = Math.min(minTop, rect.top);
+            maxRight = Math.max(maxRight, rect.right);
+            maxBottom = Math.max(maxBottom, rect.bottom);
+        });
+        
+        // Position group container
+        groupContainer.style.left = `${minLeft}px`;
+        groupContainer.style.top = `${minTop}px`;
+        groupContainer.style.width = `${maxRight - minLeft}px`;
+        groupContainer.style.height = `${maxBottom - minTop}px`;
+        
+        // Add group indicator
+        const indicator = document.createElement('div');
+        indicator.className = 'group-indicator';
+        indicator.textContent = `Group (${selectedElements.size} elements)`;
+        groupContainer.appendChild(indicator);
+        
+        // Move elements into group
+        selectedElements.forEach(element => {
+            const rect = element.getBoundingClientRect();
+            element.style.position = 'absolute';
+            element.style.left = `${rect.left - minLeft}px`;
+            element.style.top = `${rect.top - minTop}px`;
+            groupContainer.appendChild(element);
+        });
+        
+        // Add group to canvas
+        document.getElementById('designCanvas').appendChild(groupContainer);
+        
+        // Clear selection
+        selectedElements.clear();
+        groupControls.classList.remove('active');
+        
+        // Make group draggable
+        makeElementDraggable(groupContainer);
+        addDoubleClickListener(groupContainer);
+    });
+
+    // Add ungroup functionality
+    document.querySelector('.ungroup-btn').addEventListener('click', function() {
+        const groups = document.querySelectorAll('.grouped-element');
+        groups.forEach(group => {
+            const elements = group.querySelectorAll('.canvas-element:not(.group-indicator)');
+            elements.forEach(element => {
+                const rect = group.getBoundingClientRect();
+                element.style.position = 'absolute';
+                element.style.left = `${rect.left + parseInt(element.style.left)}px`;
+                element.style.top = `${rect.top + parseInt(element.style.top)}px`;
+                document.getElementById('designCanvas').appendChild(element);
+            });
+            group.remove();
+        });
+    });
+
+    // Add this to your existing script
+    document.querySelectorAll('.video-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const video = this.querySelector('video');
+            const videoElement = createVideoElement(video.src);
+            designCanvas.appendChild(videoElement);
+        });
+    });
+
+    // Add layering functionality
+    function updateLayering(element, action) {
+        const canvas = document.getElementById('designCanvas');
+        const elements = Array.from(canvas.children);
+        
+        if (!elements.includes(element)) return;
+        
+        const currentIndex = elements.indexOf(element);
+        let newIndex;
+        
+        switch(action) {
+            case 'bringForward':
+                newIndex = Math.min(currentIndex + 1, elements.length - 1);
+                break;
+            case 'sendBackward':
+                newIndex = Math.max(currentIndex - 1, 0);
+                break;
+            case 'bringToFront':
+                newIndex = elements.length - 1;
+                break;
+            case 'sendToBack':
+                newIndex = 0;
+                break;
+        }
+        
+        if (newIndex !== currentIndex) {
+            canvas.insertBefore(element, elements[newIndex]);
+        }
+    }
+
+    // Add layering button event listeners
+    document.querySelector('.bring-forward').addEventListener('click', function() {
+        const selectedElement = document.querySelector('.canvas-element.selected');
+        if (selectedElement) {
+            updateLayering(selectedElement, 'bringForward');
+        }
+    });
+
+    document.querySelector('.send-backward').addEventListener('click', function() {
+        const selectedElement = document.querySelector('.canvas-element.selected');
+        if (selectedElement) {
+            updateLayering(selectedElement, 'sendBackward');
+        }
+    });
+
+    document.querySelector('.bring-to-front').addEventListener('click', function() {
+        const selectedElement = document.querySelector('.canvas-element.selected');
+        if (selectedElement) {
+            updateLayering(selectedElement, 'bringToFront');
+        }
+    });
+
+    document.querySelector('.send-to-back').addEventListener('click', function() {
+        const selectedElement = document.querySelector('.canvas-element.selected');
+        if (selectedElement) {
+            updateLayering(selectedElement, 'sendToBack');
+        }
+    });
+});
+
+// Add this new function to create video elements
+function createVideoElement(src) {
+    const element = document.createElement('div');
+    element.className = 'canvas-element video-element';
+    element.style.position = 'absolute';
+    element.style.left = '50%';
+    element.style.top = '50%';
+    element.style.transform = 'translate(-50%, -50%)';
+    element.style.cursor = 'move';
+    element.style.zIndex = '1';
+    
+    const video = document.createElement('video');
+    video.src = src;
+    video.loop = true;
+    video.muted = true;
+    video.style.width = '100%';
+    video.style.height = '100%';
+    video.style.objectFit = 'cover';
+    
+    element.appendChild(video);
+    
+    addResizeHandles(element);
+    makeElementDraggable(element);
+    addDoubleClickListener(element);
+    addDeleteButton(element);
+    
+    // Add to canvas with proper layering
+    const canvas = document.getElementById('designCanvas');
+    canvas.appendChild(element);
+    
+    return element;
+}
+</script>
